@@ -1,0 +1,9 @@
+{
+  "llm_provider": "openai",
+  "model": "gpt-4o",
+  "api_key": "",
+  "api_base": "",
+  "temperature": 0.7,
+  "max_tokens": 8000,
+  "tencent_doc_file_id": "DTnBzTkpyaEtZZnd2"
+}

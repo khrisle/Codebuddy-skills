@@ -1,0 +1,9 @@
+# 个人草稿
+drafts/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
